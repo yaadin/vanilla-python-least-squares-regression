@@ -92,11 +92,12 @@ The predicted relationship is:
 Implements manual matrix transposition.
 
 2. inverse_simple(A)
-  Performs Gauss–Jordan elimination to invert a square matrix.
-
-  Appends an identity matrix to the right and transforms [A | I] → [I | A⁻¹].
-
-  **NOTE: inverse_simple assumes matrices are invertible; singular matrices will raise an error.**
+   
+        Performs Gauss–Jordan elimination to invert a square matrix.
+      
+        Appends an identity matrix to the right and transforms [A | I] → [I | A⁻¹].
+      
+        **NOTE: inverse_simple assumes matrices are invertible; singular matrices will raise an error.**
 
 4. vectorsum(x, y)
 Element-wise addition of two vectors.
