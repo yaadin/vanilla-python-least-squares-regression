@@ -49,7 +49,9 @@ Calculates model diagnostics including:
 Returns a detailed dictionary with all computed metrics.
 
 Example Output
+
 y = 0.8x + 1.4
+
 {
   'b1': 0.8,
   'b0': 1.4,
@@ -60,6 +62,7 @@ y = 0.8x + 1.4
   '95 percent interval of confedence contains 0': False,
   'r2': 0.85
 }
+
 
 ## 2️⃣ multiple_regression.py – Multiple Linear Regression (Matrix Form)
 Implements the general form of linear regression using matrix algebra.
