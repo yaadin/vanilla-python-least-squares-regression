@@ -53,18 +53,28 @@ Example Output
 y = 0.8x + 1.4
 
 {
+
   'b1': 0.8,
+  
   'b0': 1.4,
+  
   'SE_b1': 0.173,
+  
   't': 4.62,
+  
   'p_value': 0.004,
+  
   'significant_0.01': True,
+  
   '95 percent interval of confedence contains 0': False,
+  
   'r2': 0.85
+  
 }
 
 
 ## 2️⃣ multiple_regression.py – Multiple Linear Regression (Matrix Form)
+
 Implements the general form of linear regression using matrix algebra.
 
 Mathematical Basis
@@ -73,10 +83,15 @@ The regression coefficients are found via the Normal Equation:
 ![r2](images/predicted.PNG)
 
 Where:
+
 a. X — matrix of input features (with a column of ones for the intercept)
+
 b. y — column vector of target outputs
+
 c. 𝛽 — vector of regression coefficients
+
 The predicted relationship is:
+
           **y​=β0 ​+ β1​x1 ​+ β2​x2 + ⋯ + βn​xn​**
 
 ### Functions:
@@ -106,15 +121,23 @@ c. Computes normal equation
 
 **example input**
 
+
 data = [
+
     [1, 3, 10],
+    
     [2, 5, 14],
+    
     [3, 7, 18],
+    
     [4, 10, 25],
+    
     [5, 13, 30],
+    
 ]
 
 **example output**
+
 y = 3.9142857142857144 + 0.45714285714285713x1 + 1.8571428571428572x2
 
 ### Key Concepts Implemented
