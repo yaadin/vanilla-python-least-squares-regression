@@ -5,9 +5,9 @@ This project implements linear regression algorithms entirely from first princip
 
 It demonstrates both:
 
-Simple Linear Regression — fitting a straight line through 2D data points
+1. Simple Linear Regression — fitting a straight line through 2D data points
 
-Multiple Linear Regression — fitting a hyperplane to data with multiple predictors
+2. Multiple Linear Regression — fitting a hyperplane to data with multiple predictors
 
 All mathematical operations — from averages and sums to matrix inversion — are implemented manually using core Python lists and loops.
 
