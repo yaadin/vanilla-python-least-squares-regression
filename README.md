@@ -52,26 +52,18 @@ Example Output
 
 y = 0.8x + 1.4
 
+```
 {
-
   'b1': 0.8,
-  
   'b0': 1.4,
-  
   'SE_b1': 0.173,
-  
   't': 4.62,
-  
   'p_value': 0.004,
-  
   'significant_0.01': True,
-  
   '95 percent interval of confedence contains 0': False,
-  
   'r2': 0.85
-  
 }
-
+```
 
 ## 2️⃣ multiple_regression.py – Multiple Linear Regression (Matrix Form)
 
