@@ -70,7 +70,7 @@ Implements the general form of linear regression using matrix algebra.
 Mathematical Basis
 
 The regression coefficients are found via the Normal Equation:
-![r2](predicted/r2.PNG)
+![r2](images/predicted.PNG)
 
 Where:
 a. X — matrix of input features (with a column of ones for the intercept)
