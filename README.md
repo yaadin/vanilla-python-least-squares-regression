@@ -34,7 +34,7 @@ Calculates model diagnostics including:
 
 3. Standard Error of b₁
 
-![se](se/image.PNG)
+![se](images/se.PNG)
 
 4. t-statistic
 
