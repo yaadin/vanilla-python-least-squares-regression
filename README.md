@@ -92,20 +92,23 @@ The predicted relationship is:
 Implements manual matrix transposition.
 
 2. inverse_simple(A)
+
 Performs Gauss–Jordan elimination to invert a square matrix.
+
 Appends an identity matrix to the right and transforms [A | I] → [I | A⁻¹].
+
 **NOTE: inverse_simple assumes matrices are invertible; singular matrices will raise an error.**
 
-3. vectorsum(x, y)
+4. vectorsum(x, y)
 Element-wise addition of two vectors.
 
-4. scale(x, y)
+5. scale(x, y)
 Multiplies a vector by a scalar.
 
-5. mmult(x1, x2)
+6. mmult(x1, x2)
 Full matrix multiplication implementation using repeated scaling and summation.
 
-6. multiple_regression(X)
+7. multiple_regression(X)
 
 a. Separates the last column of the dataset as output y.
 b. Adds a bias column of 1’s to X.
