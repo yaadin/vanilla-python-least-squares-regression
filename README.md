@@ -79,7 +79,7 @@ c. 𝛽 — vector of regression coefficients
 The predicted relationship is:
           **y​=β0 ​+ β1​x1 ​+ β2​x2 + ⋯ + βn​xn​**
 
-###Functions:
+### Functions:
 
 1. transpose(x)
 Implements manual matrix transposition.
@@ -105,6 +105,7 @@ b. Adds a bias column of 1’s to X.
 c. Computes normal equation
 
 **example input**
+
 data = [
     [1, 3, 10],
     [2, 5, 14],
