@@ -70,7 +70,7 @@ def assess_accuracy(b1, b0, bottom, xy, avgy):
         "t": t,
         "p_value": p,
         "significant_0.01": p < 0.01,
-        "95 percent interval of confedence" : conf_95,
+        "95 percent interval of confedence contains 0" : conf_95,
         "r2" : r2
     }
 
