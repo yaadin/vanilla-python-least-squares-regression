@@ -88,8 +88,7 @@ The predicted relationship is:
 
 ### Functions:
 
-1. transpose(x)
-Implements manual matrix transposition.
+1. transpose(x): Implements manual matrix transposition.
 
 2. inverse_simple(A)
    
@@ -99,20 +98,19 @@ Implements manual matrix transposition.
       
         **NOTE: inverse_simple assumes matrices are invertible; singular matrices will raise an error.**
 
-4. vectorsum(x, y)
-Element-wise addition of two vectors.
+4. vectorsum(x, y): Element-wise addition of two vectors.
 
-5. scale(x, y)
-Multiplies a vector by a scalar.
+5. scale(x, y): Multiplies a vector by a scalar.
 
-6. mmult(x1, x2)
-Full matrix multiplication implementation using repeated scaling and summation.
+6. mmult(x1, x2): Full matrix multiplication implementation using repeated scaling and summation.
 
 7. multiple_regression(X)
 
-a. Separates the last column of the dataset as output y.
-b. Adds a bias column of 1’s to X.
-c. Computes normal equation
+      a. Separates the last column of the dataset as output y.
+      
+      b. Adds a bias column of 1’s to X.
+      
+      c. Computes normal equation
 
 **example input**
 
